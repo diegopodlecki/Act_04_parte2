@@ -1,0 +1,46 @@
+/* Flexbox container */
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0;
+    height: 100vh;
+}
+
+/* Contenedor padre */
+.padre {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+    border: 4px solid #003366;
+    box-sizing: border-box;
+}
+
+/* Todos los items: alto y ancho */
+.flex-item {
+    width: 300px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+}
+
+/* Primer item: fondo rojo */
+.flex-item:nth-child(1) {
+    background: red;
+    color: white;
+}
+
+/* Segundo item: fondo azul */
+.flex-item:nth-child(2) {
+    background: blue;
+    color: white;
+}
+
+/* Último item: fondo verde */
+.flex-item:nth-child(3) {
+    background: green;
+    color: white;
+}

@@ -1,0 +1,40 @@
+/* Contenedor padre */
+.padre {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+    border: 4px solid #003366;
+    box-sizing: border-box;
+    height: 100vh;
+}
+
+/* Flexbox vertical, centrado en eje X, orden inverso */
+.flex-container {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    height: 100%;
+}
+
+.flex-item {
+    height: 300px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0;
+    color: white;
+}
+
+.flex-item:nth-child(1) {
+    background: red;
+}
+.flex-item:nth-child(2) {
+    background: blue;
+}
+.flex-item:nth-child(3) {
+    background: green;
+}
